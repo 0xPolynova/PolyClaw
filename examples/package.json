@@ -1,0 +1,18 @@
+{
+  "name": "polyclaw-examples",
+  "version": "1.0.0",
+  "description": "Runnable examples for Polynova Polymarket API",
+  "type": "module",
+  "scripts": {
+    "markets": "tsx fetch-markets.ts",
+    "positions": "tsx fetch-positions.ts",
+    "orderbook": "tsx fetch-orderbook.ts",
+    "trader-stats": "tsx fetch-trader-stats.ts",
+    "research": "tsx research-flow.ts",
+    "trade": "tsx trade-flow.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
