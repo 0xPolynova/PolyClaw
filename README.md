@@ -1,5 +1,7 @@
 # PolyClaw
 
+<img width="715" height="545" alt="Screenshot_2026-02-05_at_16 19 38" src="https://github.com/user-attachments/assets/b7a66e05-3d7e-4dd6-8e92-69aebbf9a2ed" />
+
 OpenClaw skills and examples for the **Polynova API**—research Polymarket, check balances, place orders, and run copy-trading from AI agents.
 
 **Base URL:** `https://polynova-api-server.fly.dev`
