@@ -1,7 +1,6 @@
 # PolyClaw
 
-<img width="1500" height="1500" alt="polyclaw" src="https://github.com/user-attachments/assets/229abffe-abad-4f4e-8072-fbc6d71bbb62" />
-
+<img width="1500" height="500" alt="polyclaw" src="https://github.com/user-attachments/assets/07ecd021-37ee-4483-9808-671a8b6fc24c" />
 
 OpenClaw skills and examples for the **Polynova API**—research Polymarket, check balances, place orders, and run copy-trading from AI agents.
 
